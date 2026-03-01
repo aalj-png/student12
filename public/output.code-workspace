@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../../tp5/output/output"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501
+	}
+}
